@@ -22,8 +22,7 @@ no plan, limits) fail the step with a message that says what to do.
 
 ## Get an API key
 
-1. Sign up at **[app.kosa8.com](https://app.kosa8.com)**. New accounts start on the free **Starter** plan:
-   no card; [pricing](https://kosa8.com/pricing/) lists its limits.
+1. Sign up at **[app.kosa8.com](https://app.kosa8.com)**. kosa8 Cloud needs a paid plan: pick one at [kosa8.com/pricing](https://kosa8.com/pricing/).
 2. Make an API key (it starts with `k8c_live_`).
 3. In Activepieces, add a **kosa8** connection and paste the key (`KOSA8_API_KEY`).
 
@@ -67,8 +66,8 @@ KOSA8_API_KEY=k8c_live_… npx vitest run test/live.test.ts   # against producti
 ## Security notes
 
 - Each sandbox is its own microVM. Code that runs in it cannot reach your Activepieces server.
-- Outbound network from a sandbox follows your kosa8 organization's egress policy (on Starter, an
-  allow-list of package registries, GitHub, Hugging Face and model APIs).
+- Outbound network from a sandbox follows your kosa8 organization's egress policy
+  (set by its plan; see https://kosa8.com/pricing/).
 - Don't pass long-lived secrets in **Environment Variables**; store them as
   [kosa8 secrets](https://docs.kosa8.com/guides/cloud-secrets/) instead.
 
