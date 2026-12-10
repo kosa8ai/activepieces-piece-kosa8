@@ -5,7 +5,7 @@ import { kosa8Api } from './common/client';
 const markdownDescription = `
 Make an API key in the kosa8 web app at [app.kosa8.com](https://app.kosa8.com) under **API keys** (it starts with \`k8c_live_\`).
 
-New accounts start on the free **Starter** plan: no card, $10 of one-time Cloud usage.
+kosa8 Cloud needs a paid plan: pick one at [kosa8.com/pricing](https://kosa8.com/pricing/).
 `;
 
 export const kosa8Auth = PieceAuth.SecretText({
