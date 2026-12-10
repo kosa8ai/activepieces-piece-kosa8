@@ -23,7 +23,7 @@ no plan, limits) fail the step with a message that says what to do.
 ## Get an API key
 
 1. Sign up at **[app.kosa8.com](https://app.kosa8.com)**. New accounts start on the free **Starter** plan:
-   no card, $10 of one-time Cloud usage, 2 sandboxes at once, each up to 2 vCPU and 4 GB.
+   no card; [pricing](https://kosa8.com/pricing/) lists its limits.
 2. Make an API key (it starts with `k8c_live_`).
 3. In Activepieces, add a **kosa8** connection and paste the key (`KOSA8_API_KEY`).
 
