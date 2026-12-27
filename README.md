@@ -80,3 +80,7 @@ KOSA8_API_KEY=k8c_live_… npx vitest run test/live.test.ts   # against producti
 ## License
 
 MIT
+
+## Install from npm
+
+On a self-hosted Activepieces, add the piece by its npm name: `@kosa8/piece-kosa8` (Platform admin → Pieces → Install piece). `scripts/npm-package.sh` builds the npm package from this repo.
